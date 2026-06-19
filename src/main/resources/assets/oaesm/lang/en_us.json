@@ -1,0 +1,53 @@
+{
+  "item.oaesm.test": "Mod Icon Item",
+
+  "item.oaesm.oats": "Growing Oats",
+  "item.oaesm.prepared_oats": "Cooking Oats",
+
+  "item.oaesm.haggis": "Bowl of Haggis",
+  "item.oaesm.tscone": "Raw Tattie Scone",
+  "item.oaesm.tscone_cooked": "Cooked Tattie Scone",
+  "item.oaesm.porridge_cold": "Bowl of Overnight Oats",
+  "item.oaesm.porridge_cooked": "Bowl of Porridge",
+
+  "effect.oaesm.iron_effect": "Girder Drinking",
+  "item.minecraft.potion.effect.iron_potion": "Bottle of Steel Concoction",
+  "item.minecraft.splash_potion.effect.iron_potion": "Splash Bottle of Steel Concoction",
+  "item.minecraft.lingering_potion.effect.iron_potion": "Lingering Bottle of Steel Concoction",
+  "item.minecraft.tipped_arrow.effect.iron_potion": "Arrow of Steel Concoction",
+
+  "block.oaesm.ball_block": "Football Block",
+
+  "sounds.oaesm.ball_hit": "Football Block Hit",
+  "sounds.oaesm.ball_place": "Football Block Placed",
+  "sounds.oaesm.ball_step": "Football Block Step",
+  "sounds.oaesm.ball_break": "Football Block Broken",
+  "sounds.oaesm.ball_fall": "Football Block Fall",
+
+  "block.oaesm.thistle": "Thistle",
+  "block.oaesm.heather": "Heather",
+
+  "item.oaesm.herald_music_disc": "Music Disc",
+  "item.oaesm.herald_music_disc.desc": "United States airforce reserves band (1995) - Scotland the Brave",
+
+  "advancements.oaesmod.root.title": "Only An Excuse for advancements",
+  "advancements.oaesmod.root.description": "Collect a thistle or some heather",
+  "advancements.oaesmod.tattie.title": "Developer's signature",
+  "advancements.oaesmod.tattie.description": "Obtain a tattie scone",
+  "advancements.oaesmod.ball.title": "Still less useless than the SFA",
+  "advancements.oaesmod.ball.description": "Get ahold of a football. Well, it's no really a ball and you cannae foot it so-",
+  "advancements.oaesmod.haggis.title": "Hearty meal",
+  "advancements.oaesmod.haggis.description": "DISCLAIMER: no hearts were used in the crafting of this bowl of haggis",
+  "advancements.oaesmod.oats.title": "I'm wakening up already",
+  "advancements.oaesmod.oats.description": "Get ahold of some planting or cooking oats",
+  "advancements.oaesmod.cold_oats.title": "Refridgerate until morning",
+  "advancements.oaesmod.cold_oats.description": "Make a nice bowl of overnight oats",
+  "advancements.oaesmod.porridge.title": "Breakfast of champions",
+  "advancements.oaesmod.porridge.description": "Enjoy a good, warm bowl of porridge",
+  "advancements.oaesmod.herald.title": "That one song",
+  "advancements.oaesmod.herald.description": "1000 years and only one song (if you ignore all the others which can't be here due to copywrite)",
+  "advancements.oaesmod.girder.title": "Made from Girders",
+  "advancements.oaesmod.girder.description": "Enjoy a delicious, legally distinct drink of unknown flavour",
+
+  "itemgroup.scot": "OAESM"
+}

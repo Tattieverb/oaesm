@@ -1,0 +1,41 @@
+{
+  "ball_place": {
+    "subtitle": "sounds.oaesm.ball_placed",
+    "sounds": [
+      "oaesm:ball_place"
+    ]
+  },
+  "ball_break": {
+    "subtitle": "sounds.oaesm.ball_break",
+    "sounds": [
+      "oaesm:ball_break"
+    ]
+  },
+  "ball_hit": {
+    "subtitle": "sounds.oaesm.ball_hit",
+    "sounds": [
+      "oaesm:ball_hit"
+    ]
+  },
+  "ball_step": {
+    "subtitle": "sounds.oaesm.ball_step",
+    "sounds": [
+      "oaesm:ball_step"
+    ]
+  },
+  "ball_fall": {
+    "subtitle": "sounds.oaesm.ball_fall",
+    "sounds": [
+      "oaesm:ball_fall"
+    ]
+  },
+
+  "herald": {
+    "sounds": [
+      {
+        "name": "oaesm:herald",
+        "stream": true
+      }
+    ]
+  }
+}

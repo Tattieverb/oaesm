@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/root",
+  "criteria": {
+    "get_oats": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:oats", "oaesm:prepared_oats"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.oats.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:oats"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.oats.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_oats"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

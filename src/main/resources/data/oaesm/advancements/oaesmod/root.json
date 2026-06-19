@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "get_thistle": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:thistle"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "get_heather": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:heather"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "oaesm:textures/item/test.png",
+    "description": {
+      "translate": "advancements.oaesmod.root.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "oaesm:thistle"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.oaesmod.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_thistle",
+      "get_heather"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

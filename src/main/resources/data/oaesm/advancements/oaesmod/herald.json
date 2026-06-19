@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/root",
+  "criteria": {
+    "find_herald": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:herald_music_disc"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.herald.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:herald_music_disc"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.herald.title"
+    }
+  },
+  "requirements": [
+    [
+      "find_herald"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

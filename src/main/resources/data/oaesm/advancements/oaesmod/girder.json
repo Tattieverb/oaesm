@@ -1,0 +1,31 @@
+{
+  "parent": "oaesm:oaesmod/root",
+  "criteria": {
+    "get_brew": {
+      "conditions": {
+        "effects": {
+          "oaesm:iron_effect": {}
+        }
+      },
+      "trigger": "minecraft:effects_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.girder.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "minecraft:glass_bottle"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.girder.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_brew"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

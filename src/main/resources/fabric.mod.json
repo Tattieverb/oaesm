@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "oaesm",
+	"version": "${version}",
+	"name": "Only An Excuse for a Scottish Mod",
+	"description": "A slightly rough around the edges mod full of random Scottish things",
+	"authors": [
+		"Tattieverb - all the actual programming, art work, custom sound effects \n The US airforce reserve band - Scotland the brave audioclip used for music disc https://www.music.af.mil/Multimedia/Music/Public-Domain-Music/"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/user/Tattieverb",
+		"sources": "https://github.com/Tattieverb/oaesm-1.20.1.git"
+	},
+	"license": "MIT",
+	"icon": "assets/oaesm/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tattieverb.oaesm.OAESMod"
+		],
+        "client": [
+          "net.tattieverb.oaesm.OAESModClient"
+        ],
+		"fabric-datagen": [
+			"net.tattieverb.oaesm.OAESModDataGenerator"
+		]
+	},
+	"mixins": [
+		"oaesm.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

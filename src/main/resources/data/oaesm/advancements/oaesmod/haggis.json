@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/oats",
+  "criteria": {
+    "make_haggis": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:haggis"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.haggis.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:haggis"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.haggis.title"
+    }
+  },
+  "requirements": [
+    [
+      "make_haggis"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/root",
+  "criteria": {
+    "make_tattie": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:tscone"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.tattie.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:tscone"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.tattie.title"
+    }
+  },
+  "requirements": [
+    [
+      "make_tattie"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

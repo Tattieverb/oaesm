@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/cold_oats",
+  "criteria": {
+    "make_porridge": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:porridge_cooked"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.porridge.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:porridge_cooked"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.porridge.title"
+    }
+  },
+  "requirements": [
+    [
+      "make_porridge"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

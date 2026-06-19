@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bowl"
+    },
+    "O": {
+      "item": "oaesm:prepared_oats"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    " W ",
+    "OOO",
+    " B "
+  ],
+  "result": {
+    "item": "oaesm:porridge_cold"
+  },
+  "show_notification": true
+}

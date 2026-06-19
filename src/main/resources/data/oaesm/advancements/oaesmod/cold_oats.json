@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/oats",
+  "criteria": {
+    "get_Coats": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:porridge_cold"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.cold_oats.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:porridge_cold"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.cold_oats.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_Coats"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

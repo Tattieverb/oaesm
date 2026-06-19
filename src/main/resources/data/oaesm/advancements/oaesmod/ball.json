@@ -1,0 +1,33 @@
+{
+  "parent": "oaesm:oaesmod/root",
+  "criteria": {
+    "make_ball": {
+      "conditions": {
+        "items": [
+          {
+            "items": ["oaesm:ball_block"]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oaesmod.ball.description"
+    },
+    "icon": {
+      "count": 1,
+      "item": "oaesm:ball_block"
+    },
+    "title": {
+      "translate": "advancements.oaesmod.ball.title"
+    }
+  },
+  "requirements": [
+    [
+      "make_ball"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,13 @@
+// 1.20.1	2026-06-19T16:50:39.1427098	Only An Excuse for a Scottish Mod/Recipes
+50f0e7289e5a6b95742d49bd942c54bdf195535b data\oaesm\recipes\porridge_cooked.json
+70e664062e551b50a7063a846cf6898ca428a988 data\oaesm\advancements\recipes\misc\ball_block.json
+453b90e953e27462f6d79e71420d45f5bfc69283 data\oaesm\recipes\ball_block.json
+3b9797e38a78cc0628602f64593a8817d1dd7b45 data\oaesm\recipes\haggis.json
+d330ce3600aef6d24c754d1128a1f55aec98514e data\oaesm\recipes\tscone.json
+22f80eff8c35979b5df1be49ee89c4d15496ac94 data\oaesm\advancements\recipes\food\tscone.json
+3c1375571949371d611669c1d14bbd6f3c38d85a data\oaesm\advancements\recipes\food\porridge_cooked.json
+6d8cf52d06af65b66a78b7fef622107101b6624d data\oaesm\advancements\recipes\food\haggis.json
+4896befd61dd3571190e36474795c66759e32155 data\oaesm\advancements\recipes\food\porridge_cold.json
+1b45918c9e599125bea9a033e1dece406e24c6b3 data\oaesm\recipes\porridge_cold.json
+643ea966fa621c1cb68bf0de6eab401698c461f0 data\oaesm\recipes\tscone_cooked.json
+bbf3eec7ed4a97b693344a659242b0c6e0cea886 data\oaesm\advancements\recipes\food\tscone_cooked.json
